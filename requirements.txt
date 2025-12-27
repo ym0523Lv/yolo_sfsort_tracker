@@ -1,0 +1,17 @@
+torch>=2.2
+torchvision
+numpy
+pandas
+opencv-python
+pyyaml
+tqdm
+scipy
+scikit-learn
+matplotlib
+filterpy
+lap
+pillow
+tensorboard
+thop
+seaborn
+cython_bbox # 有时候需要这个
